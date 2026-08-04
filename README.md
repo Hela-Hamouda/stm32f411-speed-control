@@ -17,6 +17,4 @@ Driver C++ orienté objet structuré en 6 classes avec héritage, permettant :
 - Input Capture, ADC, PWM
 - Régulation thermique
 
-## Auteur
 
-Hela Hamouda — Élève ingénieure en Génie Électrique, ENIT
